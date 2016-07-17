@@ -15,7 +15,12 @@ Server | /Accounts.xml
     <Account>
       <Name>SomeAdminHere</Name>
       <Password></Password>
-      <Level>Admin</Level>
+      <Level>Administrator</Level>
+    </Account>
+    <Account>
+      <Name>SomeModHere</Name>
+      <Password></Password>
+      <Level>Moderator</Level>
     </Account>
     <Account>
       <Name>SomeNameHere</Name>
