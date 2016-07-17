@@ -2,7 +2,7 @@ Used by | Path
 --- | ---
 Client | /scripts/GTACOOPSettings.xml
 
-##Content
+##Example Content
 ```xml
 <?xml version="1.0"?>
 <PlayerSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
