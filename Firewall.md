@@ -6,7 +6,7 @@ In result, if you want to allow GTA5.exe to have internet access to the master s
 
 It's up to you how you'll add them.
 
-##Adding rules manually
+###Adding rules manually
 I have simple exported the 2 rules as csv to you so you just need to create new rules and take the values from the text below.
 
 ```csv
@@ -15,7 +15,7 @@ GTA Allow Coop Master Server,,All,Yes,Allow,No,S:\Grand Theft Auto\GTA V\GTA5.ex
 GTA Allow Co-Op Servers,,All,Yes,Allow,No,S:\Grand Theft Auto\GTA V\GTA5.exe,Any,Any,UDP,Any,4499,Any,Any,Any,Any,
 ```
 
-##Adding rules through [Windows Firewall Control](http://binisoft.org/wfc.php)
+###Adding rules through [Windows Firewall Control](http://binisoft.org/wfc.php)
 
 ```xml
 Coming Soon
