@@ -2,7 +2,7 @@ Used by | Path
 --- | ---
 Server | /Accounts.xml
 
-##Content
+##Example Content
 ```xml
 <?xml version="1.0"?>
 <UserList xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
