@@ -1,5 +1,4 @@
-@Guad please fill it up when you have time.
-
 * 0: User
-* ?: Admin
-* ?: Owner
+* 1: Moderator
+* 2: Administrator
+* 3: Owner
