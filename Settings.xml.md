@@ -1,6 +1,8 @@
 Used by | Path
 --- | ---
 Server | /Settings.xml
+
+##Content
 ```xml
 <?xml version="1.0"?>
 <ServerSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
