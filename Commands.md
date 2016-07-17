@@ -3,7 +3,7 @@
 
 | Command | Level | Description |
 | ---- |----| -----|
-| `/register [Password] | Guest | Adds you to the server's `Accounts.xml` file so the server can recognize you. |
+| `/register [Password]` | Guest | Adds you to the server's `Accounts.xml` file so the server can recognize you. |
 | `/login` | User | Authorizes you to the server. |
 | `/logout` | User | Logs you out. |
 | `/tp [Player name]` | Admin | Teleports you to the specified player. |
