@@ -9,7 +9,7 @@
 * Orange: `~o~`
 * Grey: `~c~`, `~m~`, `~t~`
 * Black: `~l~`, `~u~`
-* Yellow: `~`y~`
+* Yellow: `~y~`
 
 ##Formatting
 * Big: `~h~` 
