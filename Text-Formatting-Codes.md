@@ -7,7 +7,7 @@
 * Green: `~g~`
 * White: `~w~`
 * Orange: `~o~`
-* Grey: `~c~`, `~m~, `~t~`
+* Grey: `~c~`, `~m~`, `~t~`
 * Black: `~l~`, `~u~`
 * Yellow: `~`y~`
 
