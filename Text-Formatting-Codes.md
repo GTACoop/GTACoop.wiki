@@ -1,6 +1,7 @@
 ##Colors
 * Purple: `~p~`
 * Red: `~r~`
+* Green: `~g~`
 
 ***
 ##Formatting
