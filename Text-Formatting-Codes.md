@@ -2,6 +2,7 @@
 * Purple: `~p~`
 * Red: `~r~`
 * Green: `~g~`
+* White: `~w~`
 
 ***
 ##Formatting
