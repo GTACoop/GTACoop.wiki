@@ -4,10 +4,8 @@
 * Green: `~g~`
 * White: `~w~`
 
-***
 ##Formatting
 * Big: `~h~` 
 
-***
 ##Other
 * Normal: `~n~`
