@@ -3,6 +3,7 @@
 
 | Command | Level | Description |
 | ---- |----| -----|
+| `/q` | Guest | Disconnects from the current server. |
 | `/register [Password]` | Guest | Adds you to the server's `Accounts.xml` file so the server can recognize you. |
 | `/login` | User | Authorizes you to the server. |
 | `/logout` | User | Logs you out. |
