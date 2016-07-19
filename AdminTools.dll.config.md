@@ -6,7 +6,7 @@
 | `KickOnNameDifference` | True/False | Kicks every player which's nickname is not the same as his Socialclub name. |
 | `SocialClubOnly` | True/False | Kicks every player if their social club name is "RLD!", "Player" or "nosTEAM".  |
 | `MOTD` | Any Text | A custom welcommessage which will be send to new players through the chat. |
-| `MaxPing` | Number | If players exceed these ping limit, they'll get kicked. |
+| `MaxPing` | Number | If players exceed this ping limit, they'll get kicked. |
 | `AntiClones` | True/False | If a "Player (1)" connects, "Player" will get kicked. (Only use this on private servers) |
 | `KickOnOutdatedScript` | True/False | Checks if the player's script version matches `ScriptVersion`. |
 | `KickOnOutdatedGame` | True/False | Checks if the player's game version matches `KickOnOutdatedGame`.  |
