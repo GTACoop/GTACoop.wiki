@@ -16,6 +16,7 @@
 
 ##Other
 * Normal: `~n~`
+* Unknown: `~s~`
 
 ###Teststring
 ```
