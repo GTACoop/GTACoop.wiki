@@ -2,6 +2,7 @@
 * Purple: `~p~`
 * Pink: `~q~`
 * Blue: `~b~`
+* Darkblue: `~d~`
 * Red: `~r~`
 * Green: `~g~`
 * White: `~w~`
