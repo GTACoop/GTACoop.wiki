@@ -1,3 +1,4 @@
-Location | Adress | Weblist | Creator | Description
---- | --- | --- | --- | ---
-UK | `http://46.101.1.92/` | [list.gtampco-op.cf](http://46.101.1.92/) | [Guad](https://github.com/Guad) | Official and default master server
+Status | Location | Adress | Weblist | Creator | Description
+--- | --- | --- | --- | --- | ---
+🍎 | <a href="https://en.wikipedia.org/wiki/United_Kingdom"><img alt="EU/UK" src="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg" height="20" width="35"></a> | `http://46.101.1.92/` | [list.gtampco-op.cf](http://46.101.1.92/) | [Guad](https://github.com/Guad) | Official and default master server
+🍏 | <a href="https://en.wikipedia.org/wiki/Germany"><img alt="EU/DE" src="https://upload.wikimedia.org/wikipedia/en/b/ba/Flag_of_Germany.svg" height="20"></a> | `http://79.143.189.135/` | [gta.just4fear.org](http://79.143.189.135:5000/) | [Bluscream](https://github.com/Bluscream) | New default master server as of 0.9.3
