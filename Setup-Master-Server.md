@@ -3,4 +3,4 @@ To set up your own GTA Coop master server, you need to download the the latest [
 
 Then you need to install it `sudo chmod +x install.sh;./install.sh`
 
-And start it `sudo chmod +x start.sh;./start.sh`
+You can start it later on by running `./start.sh`
