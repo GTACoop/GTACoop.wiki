@@ -2,7 +2,9 @@
 
 ###Server
 [Accounts.xml](https://github.com/Bluscream/GTACoop/wiki/Accounts.xml)
+
 [Banlist.xml](https://github.com/Bluscream/GTACoop/wiki/Banlist.xml)
+
 [Settings.xml](https://github.com/Bluscream/GTACoop/wiki/Settings.xml)
 
 ###Client
